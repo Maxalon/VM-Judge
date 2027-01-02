@@ -1,0 +1,101 @@
+{
+  "fetched_at": "2027-01-02T11:30:29Z",
+  "scryfall": [
+    {
+      "type": "oracle_cards",
+      "updated_at": "2027-01-02T10:02:05.989+00:00",
+      "compressed_size": 25634065
+    },
+    {
+      "type": "unique_artwork",
+      "updated_at": "2027-01-02T10:03:06.553+00:00",
+      "compressed_size": 34809215
+    },
+    {
+      "type": "default_cards",
+      "updated_at": "2027-01-02T10:06:33.618+00:00",
+      "compressed_size": 56335457
+    },
+    {
+      "type": "all_cards",
+      "updated_at": "2027-01-02T10:19:53.614+00:00",
+      "compressed_size": 218847323
+    },
+    {
+      "type": "rulings",
+      "updated_at": "2027-01-02T10:00:33.590+00:00",
+      "compressed_size": 5509273
+    },
+    {
+      "type": "art_tags",
+      "updated_at": "2027-01-02T10:01:29.239+00:00",
+      "compressed_size": 14290001
+    },
+    {
+      "type": "oracle_tags",
+      "updated_at": "2027-01-02T10:00:35.879+00:00",
+      "compressed_size": 6206390
+    }
+  ],
+  "mtgjson": {
+    "date": "2027-01-01",
+    "version": "5.3.0+20270101"
+  },
+  "comprehensive_rules": {
+    "effective": "November 6, 2026",
+    "source": "https://raw.githubusercontent.com/taw/magic-search-engine/master/data/MagicCompRules.txt"
+  },
+  "files": [
+    {
+      "name": "MagicCompRules.txt",
+      "sha256": "d7cdcc11f2b7ab88b1164791dd0cafb6bf0c4e1f0863e0ee6abca2d3a7fb7674",
+      "bytes": 976151,
+      "parts": []
+    },
+    {
+      "name": "judge.db.xz",
+      "sha256": "a34f720abf2fb33e8d176ad2c7e4560ae0e63f8942f680f6295d258d00d6bb91",
+      "bytes": 33224176,
+      "parts": []
+    },
+    {
+      "name": "mtgjson-AllPrintings.json.xz",
+      "sha256": "b2374c77951cbb59b5724f3cf16e5bad798d66db64b6156e5ba27fb42ec2d093",
+      "bytes": 100663356,
+      "parts": [
+        "mtgjson-AllPrintings.json.xz.part00",
+        "mtgjson-AllPrintings.json.xz.part01"
+      ]
+    },
+    {
+      "name": "mtgjson-meta.json",
+      "sha256": "ec4a93f64ffc11c338579fe0fd788025b8b1b6834ea894021c2f216761a703f4",
+      "bytes": 113,
+      "parts": []
+    },
+    {
+      "name": "scryfall-bulk-manifest.json",
+      "sha256": "9bc30120d3a5a8d81d7eab18af18545f672eb2b931631a87adce3f866a9a358f",
+      "bytes": 3472,
+      "parts": []
+    },
+    {
+      "name": "scryfall-default_cards.jsonl.gz",
+      "sha256": "fb546df8cb1f4918f8d8889870adc02d4c03936de5d1e1b1dc3fed8e1e52c050",
+      "bytes": 56335457,
+      "parts": []
+    },
+    {
+      "name": "scryfall-oracle_cards.jsonl.gz",
+      "sha256": "b1f6e34a4f645858beb84cb2b108260b913e1886b98f600c0e0edc65e0dadde1",
+      "bytes": 25634065,
+      "parts": []
+    },
+    {
+      "name": "scryfall-rulings.jsonl.gz",
+      "sha256": "5283e4b09c583710c889696bbe59e3b2711fee63ec1344139f9b12454719bc25",
+      "bytes": 5509273,
+      "parts": []
+    }
+  ]
+}
